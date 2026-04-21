@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "swarm-addon",
+  "id": "collective",
   "version": "${version}",
-  "name": "Swarm Addon",
+  "name": "Collective",
   "description": "A standalone expansion of Meteor Client's swarm module with greater functionality.",
   "authors": [
     "machiecodes"
@@ -10,11 +10,11 @@
   "contact": {
     "sources": "https://github.com/machiecodes/swarm-addon"
   },
-  "icon": "assets/swarm-addon/icon.png",
+  "icon": "assets/collective/icon.png",
   "environment": "client",
   "entrypoints": {
     "meteor": [
-      "me.machie.swarmaddon.SwarmAddon"
+      "me.machie.collective.CollectiveAddon"
     ]
   },
   "custom": {

@@ -1,1 +1,1 @@
-# Swarm Addon
+# Collective Addon

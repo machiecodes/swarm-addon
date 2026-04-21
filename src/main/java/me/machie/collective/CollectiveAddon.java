@@ -1,4 +1,4 @@
-package me.machie.swarmaddon;
+package me.machie.collective;
 
 import com.mojang.logging.LogUtils;
 import meteordevelopment.meteorclient.addons.GithubRepo;
@@ -8,14 +8,14 @@ import meteordevelopment.meteorclient.systems.modules.Category;
 import meteordevelopment.meteorclient.systems.modules.Modules;
 import org.slf4j.Logger;
 
-public class SwarmAddon extends MeteorAddon {
+public class CollectiveAddon extends MeteorAddon {
     public static final Logger LOG = LogUtils.getLogger();
-    public static final Category CATEGORY = new Category("Swarm Addon");
-    public static final HudGroup HUD_GROUP = new HudGroup("Swarm Addon");
+    public static final Category CATEGORY = new Category("Collective");
+    public static final HudGroup HUD_GROUP = new HudGroup("Collective");
 
     @Override
     public void onInitialize() {
-        LOG.info("Initializing Swarm Addon");
+        LOG.info("Initializing...");
     }
 
     @Override
@@ -25,11 +25,11 @@ public class SwarmAddon extends MeteorAddon {
 
     @Override
     public String getPackage() {
-        return "me.machie.swarm";
+        return "me.machie.collective";
     }
 
     @Override
     public GithubRepo getRepo() {
-        return new GithubRepo("machiecodes", "swarm-addon");
+        return new GithubRepo("machiecodes", "collective");
     }
 }

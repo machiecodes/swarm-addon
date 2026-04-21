@@ -9,4 +9,4 @@ pluginManagement {
     }
 }
 
-rootProject.name = "swarm-addon"
+rootProject.name = "collective"
