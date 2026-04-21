@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
-  "id": "addon-template",
+  "id": "swarm-addon",
   "version": "${version}",
-  "name": "Addon Template",
-  "description": "An addon template for Meteor Client addons.",
+  "name": "Swarm Addon",
+  "description": "A standalone expansion of Meteor Client's swarm module with greater functionality.",
   "authors": [
-    "seasnail"
+    "machiecodes"
   ],
   "contact": {
-    "sources": "https://github.com/MeteorDevelopment/meteor-addon-template"
+    "sources": "https://github.com/machiecodes/swarm-addon"
   },
-  "icon": "assets/template/icon.png",
+  "icon": "assets/swarm-addon/icon.png",
   "environment": "client",
   "entrypoints": {
     "meteor": [
-      "com.example.addon.AddonTemplate"
+      "me.machie.swarmaddon.SwarmAddon"
     ]
   },
-  "mixins": [
-    "addon-template.mixins.json"
-  ],
   "custom": {
     "meteor-client:color": "225,25,25",
     "modmenu": {
