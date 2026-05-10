@@ -1,6 +1,6 @@
 <div align="center">
     <img align src="https://raw.githubusercontent.com/machiecodes/collective/master/src/main/resources/assets/collective/icon.png" alt="hmc-meteor-logo" width="200px"/>
-    <h1 align="center">HMC Meteor</h1>
+    <h1 align="center">Collective</h1>
     <a href=""><img src="https://img.shields.io/badge/Verified_Addon-No-blue" alt="Verified Addon: No"></a>
     <img src="https://img.shields.io/badge/Version-2.2.0-orange" alt="Version: 2.2.0">
     <img src="https://img.shields.io/badge/MC_Version-26.1.2-darkgreen" alt="MC Version: 1.21.1">
