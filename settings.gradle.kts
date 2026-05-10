@@ -10,3 +10,8 @@ pluginManagement {
 }
 
 rootProject.name = "collective"
+includeBuild("../meteor-client") {
+    dependencySubstitution {
+        substitute(module("meteordevelopment:meteor-client")).using(project(":"))
+    }
+}
