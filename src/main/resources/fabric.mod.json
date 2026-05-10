@@ -3,12 +3,12 @@
   "id": "collective",
   "version": "${version}",
   "name": "Collective",
-  "description": "A standalone expansion of Meteor Client's swarm module with greater functionality.",
+  "description": "HeadlessMC integration for Meteor Client.",
   "authors": [
-    "machiecodes"
+    "Machie"
   ],
   "contact": {
-    "sources": "https://github.com/machiecodes/swarm-addon"
+    "repo": "https://github.com/machiecodes/collective"
   },
   "icon": "assets/collective/icon.png",
   "environment": "client",
@@ -17,6 +17,9 @@
       "me.machie.collective.CollectiveAddon"
     ]
   },
+  "mixins": [
+    "collective.mixins.json"
+  ],
   "custom": {
     "meteor-client:color": "225,25,25",
     "modmenu": {
@@ -26,8 +29,9 @@
     }
   },
   "depends": {
-    "java": ">=21",
-    "minecraft": ["${mc_version}"],
-    "meteor-client": "*"
+    "java": ">=${jdk_version}",
+    "minecraft": "${mc_version}",
+    "meteor-client": "*",
+    "headlessmc": "*"
   }
 }

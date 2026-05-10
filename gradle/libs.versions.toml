@@ -1,29 +1,32 @@
 [versions]
-mod-version = "0.1.0"
+mod-version = "0.3.0"
 
 # Fabric (https://fabricmc.net/develop)
-minecraft = "1.21.11"
-yarn-mappings = "1.21.11+build.5"
+jdk = "25"
+minecraft = "26.1.2"
 fabric-loader = "0.19.2"
 
 # Loom (https://github.com/FabricMC/fabric-loom)
 loom = "1.16-SNAPSHOT"
 
 # Meteor (https://github.com/MeteorDevelopment/meteor-client/)
-meteor = "1.21.11-SNAPSHOT"
+meteor = "26.1.2-SNAPSHOT"
 
-# Mods
+# HeadlessMc (https://github.com/3arthqu4ke/headlessmc)
+hmc = "2.0.0"
+hmc-specifics-api = "2.1.0"
 
 [libraries]
 # Fabric base
 minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
-yarn = { module = "net.fabricmc:yarn", version.ref = "yarn-mappings" }
 fabric-loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabric-loader" }
 
 # Meteor client
 meteor-client = { module = "meteordevelopment:meteor-client", version.ref = "meteor" }
 
-# Mods
+# HeadlessMc
+hmc-runtime = { module = "me.earth.headlessmc:headlessmc-runtime", version.ref = "hmc" }
+hmc-specifics-api = { module = "me.earth.headlessmc:hmc-specifics-api", version.ref = "hmc-specifics-api" }
 
 [plugins]
-fabric-loom = { id = "fabric-loom", version.ref = "loom" }
+fabric-loom = { id = "net.fabricmc.fabric-loom", version.ref = "loom" }

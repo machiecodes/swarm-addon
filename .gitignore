@@ -31,8 +31,3 @@ bin/
 # fabric
 
 run/
-
-# claude
-
-CLAUDE.md
-.claude/
